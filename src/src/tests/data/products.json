@@ -1,0 +1,7 @@
+[
+  {"sku": "SKU-001", "name": "Notebook A5", "category": "Stationery", "unit_price": 3.5, "quantity": 40, "low_stock_threshold": 10, "active": true},
+  {"sku": "SKU-002", "name": "Gel Pen Blue", "category": "Stationery", "unit_price": 1.25, "quantity": 120, "low_stock_threshold": 25, "active": true},
+  {"sku": "SKU-003", "name": "USB-C Cable 1m", "category": "Electronics", "unit_price": 9.99, "quantity": 8, "low_stock_threshold": 10, "active": true},
+  {"sku": "SKU-004", "name": "Ceramic Mug", "category": "Home", "unit_price": 6.75, "quantity": 15, "low_stock_threshold": 5, "active": true},
+  {"sku": "SKU-005", "name": "AA Batteries 4pk", "category": "Electronics", "unit_price": 4.2, "quantity": 0, "low_stock_threshold": 8, "active": true}
+]
