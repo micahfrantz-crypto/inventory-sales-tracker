@@ -1,0 +1,6 @@
+[
+  {"type": "RESTOCK", "tx_id": "T0001", "sku": "SKU-002", "product_name": "Gel Pen Blue", "quantity": 50, "unit_price": 1.25, "timestamp": "2026-09-14T09:00:00+00:00"},
+  {"type": "SALE", "tx_id": "T0002", "sku": "SKU-001", "product_name": "Notebook A5", "quantity": 3, "unit_price": 3.5, "timestamp": "2026-09-15T14:30:00+00:00"},
+  {"type": "SALE", "tx_id": "T0003", "sku": "SKU-002", "product_name": "Gel Pen Blue", "quantity": 10, "unit_price": 1.25, "timestamp": "2026-09-16T10:05:00+00:00"},
+  {"type": "SALE", "tx_id": "T0004", "sku": "SKU-004", "product_name": "Ceramic Mug", "quantity": 2, "unit_price": 6.75, "timestamp": "2026-09-17T16:45:00+00:00"}
+]
